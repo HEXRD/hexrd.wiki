@@ -22,7 +22,7 @@ See also [load options](https://github.com/HEXRD/hexrd/wiki/ims-load-options).
 
 This is a subclass of imageseries. It has a number of built-in operations, such as flipping, dark subtraction, restriction to a sub-rectangle. It was intended to be further subclassed by adding more operations. It is instantiated with an existing imageseries and a list of operations. When a frame is requested, the processed imageseries gets the frame from the original image series and applies the operations in order. It can then be saved as a regular imageseries and loaded as usual.
 
-For more detail, see [processed imageseries](https://github.com/HEXRD/hexrd/wiki/processed-ims).
+For more detail, see [processed imageseries](https://github.com/HEXRD/hexrd/wiki/processed-imageseries).
 
 ## Interface
 
