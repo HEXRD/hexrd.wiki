@@ -1,4 +1,4 @@
-Page still under construction
+### Page still under construction
 
 # User Contributed Scripts
 
@@ -8,4 +8,4 @@ This directory contains scripts that users have created that may be useful to ot
 If you have a HEXRD script that you think will be useful to others, please see [How To Submit](#) for submission instructions.  
 
 
-Some scripts, especially any scripts used by a large portion of the HEXRD community, may eventually be incorporated into the HEXRD repository.
+Some scripts, especially those used by a large portion of the HEXRD community, may eventually be incorporated into the HEXRD repository.
