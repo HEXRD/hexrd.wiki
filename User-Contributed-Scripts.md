@@ -1,7 +1,5 @@
 ### Page still under construction
 
-# User Contributed Scripts
-
 # THE SCRIPTS IN THIS FOLDER ARE NOT MAINTAINED BY HEXRD, AND ARE NOT GUARANTEED TO WORK.
 
 This directory contains scripts that users have created that may be useful to others.  
