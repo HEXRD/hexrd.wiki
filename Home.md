@@ -76,8 +76,28 @@ new issues are discovered.]
 ## Software Lifecycle and Release Scheduling
 
 ### Contribution Guidelines
+Contributions to the Hexrd library are welcome from any who want to offer their time. As the library is a collaboration across many groups and individuals, it is important to keep consistency in style, documentation, and testing standards.
+
+#### Setting up the Development Environment
+Instructions for getting set up with the Hexrd library's development environment can be found on the main [README.md file](https://github.com/HEXRD/hexrd?tab=readme-ov-file#development).
+
+#### Software Change Process
+As Hexrd is a library of scientific software, the focus of code changes must be the utility that end-user scientists gain. The preferred path for contributing is to assume the work of an already-listed [GitHub issue](https://github.com/HEXRD/hexrd/issues) marked as ready for work, complete it as described, and provide a pull request for review. If the changes do not impact end-users in either software behavior or API use, it is assumed that the changes are for software maintenance, and requires the approval of the official development maintainers. If development work submitted in a PR has any impact on the behavior of one of the 4 workflows (EDD, HEDM, Laue, and Powder), it must be approved by a scientist assigned as an approver for such changes.
+
+The package is composed of 4 workflow types, each maintained by a subcommittee of scientists who specialize in the workflow. Changes made to any of the main 4 Hexrd workflows must be requested by and approved by these groups. The committees and their organizers are listed here:
+
+1. `edd`, organized by Kelly Nygren
+2. `hedm`, organized by Sven Gustafson
+3. `laue`, organized by Saransh Singh
+4. `powder`, organized by Christopher Budrow
+
+#### Code Style
+Hexrd uses the [PEP 8](https://peps.python.org/pep-0008/) style guide. To make things easy for developers, the [`black`](https://github.com/psf/black) library can be used to force code to adhere to the style guide. Pull requests which do not conform to PEP 8 style will be automatically labeled as such in the comments of the PR, and justification must be provided by the requestor for approval.
+
+#### Unit Testing
+The Hexrd library is relied on by scientists to do mission-critical research. To ensure the 
+
 ### Documentation
-### Testing and Quality Assurance
 
 
 ## Funding and Sponsorship Acknowledgement
