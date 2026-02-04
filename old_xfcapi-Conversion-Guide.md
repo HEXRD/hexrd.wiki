@@ -4,6 +4,7 @@ Changes:
 - Function name: `anglesToGVec` -> `angles_to_gvec`
 - Argument name: `bHat_l` -> `beam_vec`
 - Argument name: `eHat_l` -> `eta_vec`
+- Argument name: `rMat_c` -> `rmat_c`
 
 Before:
 ```python
@@ -11,7 +12,7 @@ from hexrd.core.transforms.xfcapi import anglesToGVec
 
 ...
 
-anglesToGVec(angs, bHat_l=self.bvec, eHat_l=self.etavec)
+anglesToGVec(angs, bHat_l=self.bvec, eHat_l=self.etavec, chi=0, rMat_c=rMat_c)
 
 ```
 
@@ -21,7 +22,7 @@ from hexrd.core.transforms.xfcapi import angles_to_gvec
 
 ...
 
-angles_to_gvec(angs, beam_vec=self.bvec, eta_vec=self.etavec)
+angles_to_gvec(angs, beam_vec=self.bvec, eta_vec=self.etavec, chi=0, rmat_c=rmat_c)
 ```
 
 ## `anglesToDVec`
@@ -30,6 +31,7 @@ Changes:
 - Function name: `anglesToDVec` -> `angles_to_dvec`
 - Argument name: `bHat_l` -> `beam_vec`
 - Argument name: `eHat_l` -> `eta_vec`
+- Argument name: `rMat_c` -> `rmat_c`
 
 Before:
 ```python
@@ -37,7 +39,7 @@ from hexrd.core.transforms.xfcapi import anglesToDVec
 
 ...
 
-anglesToDVec(angs, bHat_l=self.bvec, eHat_l=self.etavec)
+anglesToDVec(angs, bHat_l=self.bvec, eHat_l=self.etavec, chi=0, rMat_c=rMat_c)
 
 ```
 
@@ -47,7 +49,7 @@ from hexrd.core.transforms.xfcapi import angles_to_dvec
 
 ...
 
-angles_to_dvec(angs, beam_vec=self.bvec, eta_vec=self.etavec)
+angles_to_dvec(angs, beam_vec=self.bvec, eta_vec=self.etavec, chi=0, rmat_c=rmat_c)
 ```
 
 ## `detectorXYToGvec`
