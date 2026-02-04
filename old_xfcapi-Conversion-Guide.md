@@ -1,3 +1,5 @@
+NOTE: any arguments that are not listed are assumed to be unchanged (same name, same type).
+
 ## `anglesToGVec`
 
 Changes:
