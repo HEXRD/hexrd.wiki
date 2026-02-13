@@ -89,10 +89,11 @@ detectorXYToGvec(xy_det, rMat_d, rMat_s, tVec_d, tVec_s, tVec_c, distortion, bea
 
 After:
 ```python
-from hexrd.core.transforms.xfcapi import xy_to_gvec
+from hexrd.core.transforms.xfcapi import make_beam_rmat, xy_to_gvec
 
 ...
 
+rmat_b = make_beam_rmat(beamVec, etaVec)
 xy_to_gvec(xy_d, rmat_d, rmat_s, tvec_d, tvec_s, tvec_c, rmat_b, distortion, output_ref)
 ```
 
